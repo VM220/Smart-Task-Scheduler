@@ -1,0 +1,26 @@
+[
+  {
+    "id": "3b7f301f-9430-4aaa-a413-aac440527b7f",
+    "title": "Reminder check",
+    "details": "To check if the reminder feature is working properly",
+    "priority": "CRITICAL",
+    "deadline": "2025-10-25T13:56:00",
+    "completed": false
+  },
+  {
+    "id": "6c7a70a0-de4a-48af-b9ff-4d7cf49149c4",
+    "title": "Study Springboot",
+    "details": "Coursera module 2 complete today",
+    "priority": "HIGH",
+    "deadline": "2025-10-25T19:00:00",
+    "completed": false
+  },
+  {
+    "id": "d799d80d-bc6f-4dea-94a5-9a76a21ee4a0",
+    "title": "ThoughtWorksTest",
+    "details": "Give the hackerank test. \nLink is on your personal mail",
+    "priority": "HIGH",
+    "deadline": "2025-10-26T10:00:00",
+    "completed": false
+  }
+]
